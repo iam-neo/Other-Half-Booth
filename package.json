@@ -1,0 +1,32 @@
+{
+  "name": "other-half-photobooth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "other half — offline split-screen musical photo booth rebuilt with React, TypeScript, Vite, Tailwind CSS, and IndexedDB",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "start": "node server.mjs",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.2.5",
+    "@mediapipe/tasks-vision": "^0.10.22-rc.20250304",
+    "@vercel/blob": "^2.9.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.0.3"
+  }
+}
